@@ -1,3 +1,7 @@
 .DS_Store
 *.zip
 *.pptx.inspect.ndjson
+**/node_modules/
+**/dist/
+**/node_modules/
+**/dist/
